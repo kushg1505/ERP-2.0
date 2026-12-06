@@ -238,5 +238,125 @@
     "lunch": "Pindi Chole, Mix Veg, Rice, Papad, Pineapple Raita, Roti, Salad",
     "snacks": "Dhokla, Bread, Jam, Ginger Tea, Lassi",
     "dinner": "Aloo Shimla Mirch, Tomato Dal, Roti, Rice, Salad, Boondi Laddu"
+  },
+  {
+    "date": "01-12-2026",
+    "day": "Tuesday",
+    "breakfast": "Uttapam, Chutney, Sambar, Banana, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Kadhi Pakoda, Jeera Aloo, Roti, Jeera Rice, Salad, Papad",
+    "snacks": "Chowmein, Bread, Jam, Ginger Tea, Tomato soup",
+    "dinner": "Chana Masala Dry, Arhar Dal, Roti, Rice, Salad, Rice Kheer"
+  },
+  {
+    "date": "02-12-2026",
+    "day": "Wednesday",
+    "breakfast": "Omlette, Paneer Toast, Apple, Bread, Jam, Milk, Cornflakes, Tea, Coffee, Horlicks",
+    "lunch": "Rajma, Fry Aloo, curd, Roti, Jeera Rice, Salad, Papad",
+    "snacks": "Pyaz Kachori, Bread, Jam, Tea, Coffee",
+    "dinner": "Sukha Chicken, Matar Paneer, Dal Tadka, Roti, Rice, Salad"
+  },
+  {
+    "date": "03-12-2026",
+    "day": "Thursday",
+    "breakfast": "Idli, Sambhar, Chutney, Bread, Guava, Jam, Milk, Cornflakes, Tea, Coffee",
+    "lunch": "Chhole Kulche, Lemon Rice, Boondi Raita, Salad, Arhar Daal",
+    "snacks": "Masala Idli, Bread, Jam, Ginger Tea, Nimbu Pani",
+    "dinner": "Chilli Soyabean, Mix Dal, Roti, Rice, Salad, Fruit Custard"
+  },
+  {
+    "date": "04-12-2026",
+    "day": "Friday",
+    "breakfast": "Boiled eggs, Paneer Toast, Banana, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Pindi Chhole, Mix Dal, Curd, Rice, Roti, Papad, Salad",
+    "snacks": "Samosa, Bread, Jam, Ginger Tea, Hot chocolate",
+    "dinner": "Chicken Curry Homesyle, Matar Paneer, Chana Dal, Roti, Rice, Salad"
+  },
+  {
+    "date": "05-12-2026",
+    "day": "Saturday",
+    "breakfast": "Poha, Papaya, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Aloo Dum, Dal Makhni, Roti, Rice, Salad, Pineapple Raita, Fryums",
+    "snacks": "Channa Chaat, Bread, Jam, Ginger Tea, Coffee",
+    "dinner": "Pav Bhaji, Masala Khichdi, Salad, Rasgulla"
+  },
+  {
+    "date": "06-12-2026",
+    "day": "Sunday",
+    "breakfast": "Chole Bhature, Jalebi, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Kala Chana Dry, Dal Tadka, Mix Veg Raita, Roti, Salad, Rice, Papad",
+    "snacks": "Dhokla, Bread, Jam, Tea, Manchow Soup",
+    "dinner": "Egg Keema, Paneer Bhurji, Roti, Rice, Salad, Arhar Dal"
+  },
+  {
+    "date": "07-12-2026",
+    "day": "Monday",
+    "breakfast": "Aloo Pyaz Paratha, Curd, Apple, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Aloo Sabji, Chhole, Puri, Rice, Salad, Plain Raita",
+    "snacks": "Aloo Tikki, Bread, Jam, Ginger Tea, Coffee",
+    "dinner": "Mushroom Matar, Mix Dal, Roti, Rice, Salad, Motichoor Laddoo"
+  },
+  {
+    "date": "08-12-2026",
+    "day": "Tuesday",
+    "breakfast": "Vada, Chutney, Sambar, Banana, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Kadhi Pakoda, Jeera Aloo, Roti, Jeera Rice, Salad, Papad, Soya Chaap",
+    "snacks": "Chowmein, Bread, Jam, Ginger Tea, Corn soup",
+    "dinner": "Paneer Jeera Nawabi, Dal Tadka, Roti, Rice, Salad, Coconut Barfi"
+  },
+  {
+    "date": "09-12-2026",
+    "day": "Wednesday",
+    "breakfast": "Boiled eggs, Aloo Toast, Orange, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Rajma, Fry Aloo, curd, Roti, Jeera Rice, Salad, Papad",
+    "snacks": "Samosa, Bread, Jam, Tea, Coffee",
+    "dinner": "Chicken curry, Matar Paneer, Chana Dal, Roti, Rice, Salad"
+  },
+  {
+    "date": "10-12-2026",
+    "day": "Thursday",
+    "breakfast": "Uttapam, Chutney, Sambar, Banana, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Aloo Dum, Dal Makhni, Roti, Rice, Salad, Pineapple Raita, Fryums",
+    "snacks": "Pyaz kachori, Bread, Jam, Ginger Tea, hot chocolate",
+    "dinner": "Sarso ka saag, Makke ki Roti, Rice, Salad, Jaggery"
+  },
+  {
+    "date": "11-12-2026",
+    "day": "Friday",
+    "breakfast": "Omlette, Aloo Toast, Papaya, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Gajar Matar, Gatte ki sabzi, Roti, Rice, Salad, Papad",
+    "snacks": "Aloo Bonda, Bread, Jam, Ginger Tea, Coffee",
+    "dinner": "Chicken Biryani, Veg Biryani, Green Chutney, Raita, Salad"
+  },
+  {
+    "date": "12-12-2026",
+    "day": "Saturday",
+    "breakfast": "Gobhi Prantha, Guava, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Malai Kofta, Dal Makhni, Rice, Roti, Salad, Fryums, Mix Veg Raita",
+    "snacks": "Bread Pakora, Bread, Jam, Ginger Tea, Corn Soup",
+    "dinner": "Veg Manchurian, Fried Rice, Noodles, Salad, Rasgulla"
+  },
+  {
+    "date": "13-12-2026",
+    "day": "Sunday",
+    "breakfast": "Chole Puri, Jalebi, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Mix Veg, Tomato Dal, Rice, Roti, Salad, Mix Veg Raita, Fryums",
+    "snacks": "Pyaz Kachori, Bread, Jam, Tea, Coffee",
+    "dinner": "Paneer Butter Masala, Egg Masala, Dal Tadka, Roti, Rice, Salad"
+  },
+  {
+    "date": "14-12-2026",
+    "day": "Monday",
+    "breakfast": "Aloo Pyaz Paratha, Curd, Apple, Bread, Jam, Tea, Coffee, Milk, Cornflakes",
+    "lunch": "Dal Fry, Aloo Gobhi, Pulao, Roti, Pineapple Raita, Pappad",
+    "snacks": "Maggi, Bread, Jam, Ginger Tea, Coffee",
+    "dinner": "Aloo Bhindi, Tomato Dal, Roti, Rice, Salad, Sooji Halwa"
+  },
+  {
+    "date": "15-12-2026",
+    "day": "Tuesday",
+    "breakfast": "Vada, Chutney, Sambar, Banana, Bread, Jam, Tea, Coffee, Milk, Cornflakes, Horlicks",
+    "lunch": "Kadhi Pakoda, Jeera Aloo, Roti, Jeera Rice, Salad, Papad, Soya Chaap",
+    "snacks": "Samosa, Bread, Jam, Ginger Tea, hot chocolate",
+    "dinner": "Aloo Soyabean, Masoor Dal, Roti, Rice, Salad, Besan Laddoo"
   }
 ]
